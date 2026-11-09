@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 | AWS SBG JKUAT</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      background:
+        radial-gradient(circle at top left, #7137a8, transparent 45%),
+        linear-gradient(135deg, #170d2b, #291044, #49206c);
+      padding: 25px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 650px;
+      text-align: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .brand {
+      font-size: 15px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      color: #ffad42;
+      margin-bottom: 30px;
+    }
+
+    .error-number {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      font-size: clamp(100px, 25vw, 190px);
+      font-weight: 900;
+      line-height: 1;
+      color: #ff9d2e;
+      text-shadow: 0 8px 0 #a84c15;
+    }
+
+    .error-number span {
+      display: inline-block;
+      animation: spring 1s cubic-bezier(.34, 1.56, .64, 1) both;
+    }
+
+    .error-number span:nth-child(1) {
+      animation-delay: 0.1s;
+    }
+
+    .error-number span:nth-child(2) {
+      animation-delay: 0.3s;
+    }
+
+    .error-number span:nth-child(3) {
+      animation-delay: 0.5s;
+    }
+
+    @keyframes spring {
+      0% {
+        transform: translateY(-180px) rotate(-15deg);
+        opacity: 0;
+      }
+      65% {
+        transform: translateY(15px) rotate(5deg);
+        opacity: 1;
+      }
+      82% {
+        transform: translateY(-8px) rotate(-3deg);
+      }
+      100% {
+        transform: translateY(0) rotate(0);
+        opacity: 1;
+      }
+    }
+
+    h1 {
+      font-size: clamp(25px, 5vw, 36px);
+      margin: 25px 0 12px;
+    }
+
+    .message {
+      color: #e2d6f1;
+      font-size: 16px;
+      line-height: 1.7;
+      max-width: 480px;
+      margin: 0 auto 28px;
+    }
+
+    .home-button {
+      display: inline-block;
+      padding: 15px 28px;
+      background: #ff9d2e;
+      color: #251139;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: transform .25s, background .25s;
+    }
+
+    .home-button:hover {
+      background: #ffbd69;
+      transform: translateY(-5px);
+    }
+
+    .emoji {
+      position: fixed;
+      font-size: 28px;
+      opacity: .75;
+      animation: float 5s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    .emoji:nth-of-type(1) {
+      top: 12%;
+      left: 12%;
+    }
+
+    .emoji:nth-of-type(2) {
+      top: 20%;
+      right: 13%;
+      animation-delay: 1s;
+    }
+
+    .emoji:nth-of-type(3) {
+      bottom: 15%;
+      left: 17%;
+      animation-delay: 2s;
+    }
+
+    .emoji:nth-of-type(4) {
+      bottom: 12%;
+      right: 15%;
+      animation-delay: 3s;
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0) rotate(0);
+      }
+      50% {
+        transform: translateY(-20px) rotate(12deg);
+      }
+    }
+
+    .footer {
+      margin-top: 45px;
+      font-size: 12px;
+      color: #bca9d3;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="emoji">☁️</div>
+  <div class="emoji">🚀</div>
+  <div class="emoji">✨</div>
+  <div class="emoji">🌸</div>
+
+  <main class="container">
+
+    <div class="brand">AWS SBG · JKUAT</div>
+
+    <div class="error-number" aria-label="404">
+      <span>4</span>
+      <span>0</span>
+      <span>4</span>
+    </div>
+
+    <h1>Oops! Lost in the Cloud? ☁️</h1>
+
+    <p class="message">
+      Looks like this page took an unexpected flight!
+      The link may have moved, or the page may no longer exist.
+      Don't worry, there's still plenty to explore.
+    </p>
+
+    <a href="/" class="home-button">
+      🏠 Take Me Home
+    </a>
+
+    <div class="footer">
+      © AWS SBG JKUAT · Learn Together. Build Together. Grow Together.
+    </div>
+
+  </main>
+
+</body>
+</html>
